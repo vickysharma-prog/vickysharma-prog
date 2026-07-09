@@ -1,4 +1,4 @@
-<img src="https://komarev.com/ghpvc/?username=vickysharma-prog&color=green&style=flat-square" height="40"/>
+<img src="https://komarev.com/ghpvc/?username=vickysharma-prog&color=green&style=flat-square" height="40" />
 
 [![Vicky's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=vickysharma-prog&bg_color=0d1117&color=ffffff&line=e63946&point=ffd700&area=true&area_color=e6394630&hide_border=true)](https://github.com/vickysharma-prog)
 
